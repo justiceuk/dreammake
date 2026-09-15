@@ -1,0 +1,117 @@
+{
+  "_read_me": "Edit this file to change dates, prices, availability and booking links. Do not rename the slugs — they tie each entry to its page. See EDITING.md.",
+  "_availability_values": "open = places available · one = only one space left · sold = sold out, button becomes a waiting-list email",
+  "_bookingUrl": "Paste the Stripe Payment Link for that day. Leave as \"\" and the button becomes an email enquiry instead.",
+  "workshops": [
+    {
+      "slug": "pottery",
+      "title": "Hand-built Pottery",
+      "date": "Thu 8 October 2026",
+      "time": "10am – 4pm",
+      "tutor": "Cáit Gould",
+      "price": "£185 · materials included",
+      "availability": "one",
+      "bookingUrl": "",
+      "hidden": false
+    },
+    {
+      "slug": "printmaking",
+      "title": "Botanical Printmaking",
+      "date": "Sat 24 October 2026",
+      "time": "10am – 4pm",
+      "tutor": "Esther Vale",
+      "price": "£175 · materials approx. £8",
+      "availability": "open",
+      "bookingUrl": "",
+      "hidden": false
+    },
+    {
+      "slug": "basketry",
+      "title": "Willow Basketry",
+      "date": "Wed 11 November 2026",
+      "time": "10am – 4pm",
+      "tutor": "Tom Ashby",
+      "price": "£190 · materials included",
+      "availability": "sold",
+      "bookingUrl": "",
+      "hidden": false
+    },
+    {
+      "slug": "wreaths",
+      "title": "Winter Wreaths and Foraged Foliage",
+      "date": "Thu 26 November 2026",
+      "time": "10am – 4pm",
+      "tutor": "Rosie Lambert",
+      "price": "£195 · materials included",
+      "availability": "open",
+      "bookingUrl": "",
+      "hidden": false
+    },
+    {
+      "slug": "penwash",
+      "title": "Pen and Wash: Winter Buildings",
+      "date": "Sat 16 January 2027",
+      "time": "10am – 4pm",
+      "tutor": "Michael Bray",
+      "price": "£165 · materials approx. £12",
+      "availability": "open",
+      "bookingUrl": "",
+      "hidden": false
+    },
+    {
+      "slug": "indigo",
+      "title": "Natural Dyeing and Indigo",
+      "date": "Thu 11 February 2027",
+      "time": "10am – 4pm",
+      "tutor": "Hana Osei",
+      "price": "£180 · materials included",
+      "availability": "one",
+      "bookingUrl": "",
+      "hidden": false
+    },
+    {
+      "slug": "greenwood",
+      "title": "Green Woodworking: Spoons and Spatulas",
+      "date": "Sat 20 March 2027",
+      "time": "10am – 4pm",
+      "tutor": "Will Hartnell",
+      "price": "£175 · materials included",
+      "availability": "open",
+      "bookingUrl": "",
+      "hidden": false
+    },
+    {
+      "slug": "watercolour-garden",
+      "title": "Watercolour in the Garden",
+      "date": "Thu 22 April 2027",
+      "time": "10am – 4pm",
+      "tutor": "Michael Bray",
+      "price": "£165 · materials approx. £12",
+      "availability": "open",
+      "bookingUrl": "",
+      "hidden": false
+    },
+    {
+      "slug": "summer-flowers",
+      "title": "Summer Flowers, Cut and Arranged",
+      "date": "Wed 16 June 2027",
+      "time": "10am – 4pm",
+      "tutor": "Rosie Lambert",
+      "price": "£195 · materials included",
+      "availability": "open",
+      "bookingUrl": "",
+      "hidden": false
+    },
+    {
+      "slug": "linen-stitch",
+      "title": "Hand-stitched Linen",
+      "date": "Sat 17 July 2027",
+      "time": "10am – 4pm",
+      "tutor": "Hana Osei",
+      "price": "£170 · materials included",
+      "availability": "open",
+      "bookingUrl": "",
+      "hidden": false
+    }
+  ]
+}
