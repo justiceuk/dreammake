@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wash Common Farm — map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+<style>
+  html, body { margin: 0; height: 100%; background: #DCD6C7; }
+  #map { position: absolute; inset: 0; background: #DCD6C7; }
+  /* Mute the tiles back towards the Dreammake palette */
+  .leaflet-tile-pane { filter: saturate(.42) contrast(.94) brightness(1.04) sepia(.16); }
+  .leaflet-container { font-family: Jost, system-ui, sans-serif; font-weight: 300; background: #DCD6C7; }
+  .leaflet-control-attribution { font-size: 10px; background: rgba(242,237,227,.86); color: #6E7266; }
+  .leaflet-control-attribution a { color: #6E8481; }
+  .leaflet-bar a { color: #33362F; border-radius: 0 !important; }
+  .leaflet-bar { border: 1px solid rgba(51,54,47,.25); box-shadow: none; border-radius: 0; }
+  .dm-pin { width: 18px; height: 18px; border-radius: 50%; background: #6E8481; border: 3px solid #F2EDE3; box-shadow: 0 0 0 1px rgba(51,54,47,.35); }
+  .dm-label {
+    font-family: Jost, system-ui, sans-serif; font-size: 12px; font-weight: 400;
+    letter-spacing: .14em; text-transform: uppercase; color: #33362F;
+    background: #F2EDE3; border: 1px solid rgba(51,54,47,.22);
+    padding: 5px 10px; white-space: nowrap;
+  }
+  .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #F2EDE3; border-radius: 0; box-shadow: 0 6px 24px rgba(51,54,47,.18); }
+  .leaflet-popup-content { margin: 16px 18px; font-size: 14px; line-height: 1.6; color: #4A4E45; }
+  .leaflet-popup-content strong { font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 17px; color: #33362F; display: block; margin-bottom: 4px; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<script>
+  // Wash Common Farm, Enborne Street, Newbury RG14 6RB
+  // Position is approximate to the postcode — nudge these two numbers to move the pin.
+  var FARM = [51.3866, -1.3487];
+
+  var map = L.map('map', {
+    center: FARM,
+    zoom: 14,
+    scrollWheelZoom: false,
+    zoomControl: true
+  });
+
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© OpenStreetMap contributors',
+    maxZoom: 18
+  }).addTo(map);
+
+  L.marker(FARM, {
+    icon: L.divIcon({ className: '', html: '<div class="dm-pin"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }),
+    keyboard: true,
+    title: 'Wash Common Farm'
+  }).addTo(map).bindPopup(
+    '<strong>Wash Common Farm</strong>Enborne Street, Newbury,<br>Berkshire RG14 6RB<br><br>Free parking beside the studio.'
+  );
+
+  L.marker(FARM, {
+    interactive: false,
+    icon: L.divIcon({ className: '', html: '<div class="dm-label">Wash Common Farm</div>', iconSize: [0, 0], iconAnchor: [-16, 8] })
+  }).addTo(map);
+
+  // Scroll-wheel zoom only once the map has been clicked, so the page still scrolls past it
+  map.on('click', function () { map.scrollWheelZoom.enable(); });
+  map.on('mouseout', function () { map.scrollWheelZoom.disable(); });
+</script>
+</body>
+</html>
